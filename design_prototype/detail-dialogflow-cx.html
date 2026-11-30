@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCP Ops Agent (CX) — AI Defense</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+  <div class="header-left">
+    <span class="header-logo">cisco</span>
+    <span class="header-product">Security Cloud Control</span>
+  </div>
+  <div class="header-right">
+    <span>AI Defense</span>
+    <span class="header-user">manutrip@cisco.com</span>
+  </div>
+</header>
+
+<!-- ===== LAYOUT ===== -->
+<div class="layout">
+
+  <!-- ===== SIDEBAR ===== -->
+  <nav class="sidebar">
+    <div class="sidebar-section">AI Defense</div>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#9783;</span> Dashboard
+    </a>
+    <a class="sidebar-item active" href="index.html">
+      <span class="icon">&#9776;</span> AI Inventory
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#9881;</span> AI Access
+    </a>
+    <div class="sidebar-section">Protect</div>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#9737;</span> Guardrails
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#128270;</span> Detections
+    </a>
+    <div class="sidebar-section">Settings</div>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#9881;</span> Configuration
+    </a>
+    <a class="sidebar-item" href="#">
+      <span class="icon">&#128279;</span> Integrations
+    </a>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main">
+
+    <!-- Detail Header -->
+    <div class="detail-header">
+      <a class="detail-breadcrumb" href="index.html">&larr; AI Inventory / Discovered Agents</a>
+      <div class="detail-title-row">
+        <h1 class="detail-title">GCP Ops Agent (CX)</h1>
+        <div class="detail-tags">
+          <span class="tag tag-type">Dialogflow CX Agent</span>
+          <span class="tag tag-cloud">GCP</span>
+          <span class="tag tag-region">global</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Governance Section -->
+    <div class="governance-section">
+      <div class="governance-title">Governance</div>
+      <div class="governance-grid">
+        <div class="governance-item">
+          <label>Owner</label>
+          <span class="value text-muted">Unassigned</span>
+        </div>
+        <div class="governance-item">
+          <label>Approval Status</label>
+          <span class="value"><span class="badge badge-unreviewed"><span class="badge-dot badge-dot-gray"></span> Unreviewed</span></span>
+        </div>
+        <div class="governance-item">
+          <label>Project</label>
+          <span class="value"><code>gcp-gcpmanupmplaygr-nprd-56436</code></span>
+        </div>
+        <div class="governance-item">
+          <label>Tags</label>
+          <span class="value text-muted">&mdash;</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Agent details (single card with 3 subsections matching AWS layout) -->
+    <div class="detail-section">
+      <div class="section-title">Agent details</div>
+
+      <!-- Metadata -->
+      <div style="font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--color-text); margin-bottom: var(--space-md);">Metadata</div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-lg) var(--space-xxl); padding-bottom: var(--space-lg); border-bottom: 1px solid var(--color-border-light);">
+        <div class="detail-field">
+          <label>First discovered</label>
+          <span class="value fw-medium">Sep 29, 2026</span>
+        </div>
+        <div class="detail-field">
+          <label>Last updated</label>
+          <span class="value fw-medium">Sep 30, 2026</span>
+        </div>
+        <div class="detail-field">
+          <label>Project Number</label>
+          <span class="value fw-medium">938599591022</span>
+        </div>
+        <div class="detail-field">
+          <label>Project ID</label>
+          <span class="value fw-medium">gcp-gcpmanupmplaygr-nprd-56436</span>
+        </div>
+      </div>
+
+      <!-- Asset details -->
+      <div style="font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--color-text); margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Asset details</div>
+      <div class="detail-description">GCP Operations Assistant — AI agent for answering cloud operations questions using knowledge base documents about GCP services, security, and best practices.</div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg) var(--space-xxl); padding-bottom: var(--space-lg); border-bottom: 1px solid var(--color-border-light);">
+        <div class="detail-field">
+          <label>Agent ID</label>
+          <span class="value fw-medium"><code>4fa814bf-2610-4478-95c3-eee6af0ecb67</code></span>
+        </div>
+        <div class="detail-field">
+          <label>Agent Resource Name</label>
+          <span class="value"><code>projects/gcp-gcpmanupmplaygr-nprd-56436/locations/global/agents/4fa814bf-2610-4478-95c3-eee6af0ecb67</code></span>
+        </div>
+        <div class="detail-field">
+          <label>Agent status</label>
+          <span class="value fw-medium"><span class="badge badge-status-running"><span class="badge-dot badge-dot-green"></span> Active</span></span>
+        </div>
+      </div>
+
+      <!-- Configuration -->
+      <div style="font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--color-text); margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Configuration</div>
+      <div class="detail-description">You are a friendly AI assistant that helps humans with cloud operations questions using knowledge base documents.</div>
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-lg) var(--space-xxl);">
+        <div class="detail-field">
+          <label>Foundation model</label>
+          <span class="value fw-medium"><code>gemini-2.5-flash</code></span>
+        </div>
+        <div class="detail-field">
+          <label>DANGEROUS_CONTENT</label>
+          <span class="value"><code>BLOCK_FEW</code></span>
+        </div>
+        <div class="detail-field">
+          <label>SEXUALLY_EXPLICIT_CONTENT</label>
+          <span class="value"><code>BLOCK_SOME</code></span>
+        </div>
+        <div class="detail-field">
+          <label>HARASSMENT</label>
+          <span class="value"><code>BLOCK_SOME</code></span>
+        </div>
+        <div class="detail-field">
+          <label>HATE_SPEECH</label>
+          <span class="value"><code>BLOCK_SOME</code></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Composition (donut chart + component list — matches AI Defense pattern) -->
+    <div class="detail-section">
+      <div class="section-title">Composition</div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xxl); min-height: 200px;">
+        <!-- Left: Donut chart -->
+        <div style="display: flex; align-items: center; gap: var(--space-xxl); padding: var(--space-lg) 0;">
+          <!-- Legend -->
+          <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Knowledge Bases</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text);">1</span>
+              <span style="width: 40px; height: 4px; border-radius: 2px; background: #8BC34A;"></span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Flows</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text);">1</span>
+              <span style="width: 40px; height: 4px; border-radius: 2px; background: #049FD9;"></span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Intents</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text);">2</span>
+              <span style="width: 40px; height: 4px; border-radius: 2px; background: #FF9800;"></span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text-muted);">Tools</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text-muted);">0</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text-muted);">MCP Servers</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text-muted);">0</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text-muted);">Skills</span>
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: var(--color-body-bg); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); color: var(--color-text-muted);">0</span>
+            </div>
+          </div>
+          <!-- Donut -->
+          <div style="position: relative; width: 160px; height: 160px; flex-shrink: 0;">
+            <div style="width: 160px; height: 160px; border-radius: 50%; background: conic-gradient(#8BC34A 0deg 90deg, #049FD9 90deg 180deg, #FF9800 180deg 360deg); display: flex; align-items: center; justify-content: center;">
+              <div style="width: 100px; height: 100px; border-radius: 50%; background: white; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                <span style="font-size: 28px; font-weight: var(--font-weight-bold); color: var(--color-text); line-height: 1;">4</span>
+                <span style="font-size: var(--font-size-xs); color: var(--color-text-secondary);">Components</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Component list -->
+        <div style="border-left: var(--border); padding-left: var(--space-xxl);">
+          <div style="font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--color-text); margin-bottom: var(--space-base);">Components</div>
+          <div style="display: flex; flex-direction: column; gap: var(--space-md);">
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-border-light);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">gcp-ops-agent-kb</span>
+              <span class="tag" style="background: #E8F5E9; color: #2E7D32; font-size: 11px;">Knowledge Base</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-border-light);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Default Start Flow</span>
+              <span class="tag" style="background: #EBF7FC; color: #037DAB; font-size: 11px;">Flow</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-border-light);">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Default Welcome Intent</span>
+              <span class="tag" style="background: #FFF3E0; color: #E65100; font-size: 11px;">Intent</span>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; padding: var(--space-sm) 0;">
+              <span style="font-size: var(--font-size-md); color: var(--color-text);">Default Negative Intent</span>
+              <span class="tag" style="background: #FFF3E0; color: #E65100; font-size: 11px;">Intent</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+</body>
+</html>

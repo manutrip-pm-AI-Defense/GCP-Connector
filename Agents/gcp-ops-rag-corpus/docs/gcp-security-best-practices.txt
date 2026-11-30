@@ -1,0 +1,31 @@
+GCP Security Best Practices for AI Workloads
+
+1. Identity and Access Management (IAM)
+- Use workload identity federation instead of service account keys.
+- Grant least-privilege roles to service accounts running AI workloads.
+- Use IAM Conditions to restrict access by resource, time, or IP.
+- Regularly audit IAM bindings with Policy Analyzer.
+
+2. Network Security
+- Deploy Vertex AI endpoints within VPC Service Controls perimeters.
+- Use Private Service Connect for private endpoint access.
+- Disable public endpoint access for production models.
+- Configure firewall rules to restrict ingress to AI services.
+
+3. Data Protection
+- Enable Customer-Managed Encryption Keys (CMEK) for models and datasets.
+- Use Cloud DLP to scan training data for sensitive information.
+- Encrypt data in transit using TLS 1.3.
+- Store model artifacts in encrypted Cloud Storage buckets.
+
+4. Monitoring and Logging
+- Enable Data Access audit logs for Vertex AI API calls.
+- Set up Cloud Monitoring alerts for unusual API usage patterns.
+- Monitor model prediction latency and error rates.
+- Use Cloud Logging sinks to export AI-related logs for analysis.
+
+5. Model Governance
+- Track model lineage using Vertex AI Model Registry.
+- Version all models and maintain deployment history.
+- Implement model approval workflows before production deployment.
+- Regularly validate models for drift and bias.

@@ -1,0 +1,34 @@
+# Virtual environments
+agent-engine-venv/
+**/venv/
+**/.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+
+# GCP credentials (never commit these)
+*.json.key
+service-account-*.json
+credentials.json
+
+# Claude Code local settings
+.claude/settings.local.json

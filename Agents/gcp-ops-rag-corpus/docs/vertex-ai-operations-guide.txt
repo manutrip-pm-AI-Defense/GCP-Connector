@@ -1,0 +1,31 @@
+Vertex AI Operations Guide
+
+Endpoint Monitoring
+- Monitor prediction request count, latency (p50, p95, p99), and error rate.
+- Set alerts when error rate exceeds 1% or p99 latency exceeds 5 seconds.
+- Check deployed model traffic split to verify gradual rollout percentages.
+- Review autoscaling metrics to ensure replicas scale with demand.
+
+Model Health Checks
+- Verify model serving container status via endpoint health probes.
+- Check Cloud Logging for model container startup errors.
+- Monitor GPU utilization for GPU-accelerated endpoints.
+- Review prediction logging output for unexpected model behavior.
+
+Cost Management
+- Undeploy models from endpoints when not in active use.
+- Use preemptible VMs for batch prediction jobs.
+- Right-size machine types based on actual throughput requirements.
+- Set budget alerts for Vertex AI API usage.
+
+Incident Response
+- If endpoint returns 5xx errors, check deployed model container logs first.
+- For high latency, verify machine type and replica count match load.
+- For permission errors, verify service account has aiplatform.endpoints.predict role.
+- For quota exceeded, request quota increase or implement request queuing.
+
+RAG Corpus Management
+- Monitor corpus indexing status after file uploads.
+- Verify embedding generation completed successfully.
+- Check file import status for failed or partial imports.
+- Update corpus files when source documentation changes.

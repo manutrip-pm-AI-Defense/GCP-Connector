@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Cloud Run Best Practices",
+    "content": "Cloud Run is a fully managed compute platform that lets you run containers directly on top of Google's scalable infrastructure. Best practices include: Set minimum instances to 1 for latency-sensitive services. Use concurrency settings to match your application's threading model. Always set memory limits explicitly. Use startup probes for slow-starting containers. Store secrets in Secret Manager, not environment variables.",
+    "category": "compute",
+    "tags": ["cloud-run", "containers", "serverless"]
+  },
+  {
+    "title": "Firestore Security Rules",
+    "content": "Firestore Security Rules determine who has read and write access to your database. Always start with deny-all rules and explicitly grant access. Use request.auth to verify authenticated users. Validate data types and ranges in write rules. Never rely solely on client-side validation. Use granular rules per collection rather than broad database-level rules. Test rules with the Firestore emulator before deploying.",
+    "category": "database",
+    "tags": ["firestore", "security", "rules"]
+  },
+  {
+    "title": "IAM Least Privilege Principle",
+    "content": "Follow the principle of least privilege when granting IAM roles. Use predefined roles instead of basic roles (Owner, Editor, Viewer). Grant roles at the lowest resource level possible. Use IAM Conditions for time-based or attribute-based access. Audit IAM policies regularly with Policy Analyzer. Prefer service accounts with minimal permissions for workloads. Never use user credentials in production applications.",
+    "category": "security",
+    "tags": ["iam", "security", "access-control"]
+  },
+  {
+    "title": "Cloud Storage Data Protection",
+    "content": "Protect data in Cloud Storage by enabling uniform bucket-level access. Use customer-managed encryption keys (CMEK) for sensitive data. Enable Object Versioning to protect against accidental deletion. Set lifecycle rules to automatically transition or delete old objects. Use signed URLs for time-limited access instead of making buckets public. Enable Access Logs for audit trails.",
+    "category": "storage",
+    "tags": ["gcs", "storage", "encryption", "security"]
+  },
+  {
+    "title": "VPC Network Security",
+    "content": "Secure your VPC network by using Private Google Access for internal-only communication with Google APIs. Configure firewall rules with specific source ranges, never 0.0.0.0/0 for ingress. Use VPC Service Controls to create security perimeters. Enable VPC Flow Logs for network monitoring. Use Cloud NAT for outbound internet access from private instances. Implement hierarchical firewall policies for organization-wide rules.",
+    "category": "networking",
+    "tags": ["vpc", "firewall", "network", "security"]
+  },
+  {
+    "title": "Vertex AI Model Deployment",
+    "content": "When deploying models on Vertex AI, use dedicated endpoints for production workloads. Configure autoscaling based on traffic patterns. Use model monitoring to detect training-serving skew and feature drift. Implement A/B testing with traffic splitting across model versions. Store model artifacts in Cloud Storage with versioning enabled. Use Vertex AI Pipelines for reproducible training workflows.",
+    "category": "ai-ml",
+    "tags": ["vertex-ai", "ml", "deployment", "monitoring"]
+  },
+  {
+    "title": "Cloud Logging and Monitoring",
+    "content": "Set up Cloud Logging with structured logs for better queryability. Create log-based metrics for business-critical events. Use Cloud Monitoring dashboards with SLO tracking. Configure alerting policies with multiple notification channels. Set appropriate log retention periods to manage costs. Use Error Reporting for automatic error grouping and tracking. Export logs to BigQuery for long-term analysis.",
+    "category": "observability",
+    "tags": ["logging", "monitoring", "alerts", "slo"]
+  },
+  {
+    "title": "Secret Manager Usage",
+    "content": "Use Secret Manager for all sensitive configuration: API keys, database passwords, certificates, and service account keys. Access secrets at runtime, never bake them into container images. Use secret versions for rotation without downtime. Grant secretAccessor role only to specific service accounts that need it. Enable audit logging on secret access. Automate secret rotation with Cloud Functions triggers.",
+    "category": "security",
+    "tags": ["secrets", "security", "configuration"]
+  },
+  {
+    "title": "Cloud Run Service Mesh with MCP",
+    "content": "Model Context Protocol (MCP) servers can be deployed on Cloud Run to expose AI tools as standardized endpoints. MCP provides a unified protocol for tool discovery and execution. Deploy MCP servers as Cloud Run services with authentication via IAM. Use MCP for connecting AI agents to enterprise tools, databases, and APIs. MCP supports both stdio and HTTP transports for flexibility.",
+    "category": "ai-agents",
+    "tags": ["mcp", "cloud-run", "ai-agents", "tools"]
+  },
+  {
+    "title": "AI Agent Architecture on GCP",
+    "content": "Build AI agents on GCP using Google ADK (Agent Development Kit) with Gemini models. Components include: an LLM for reasoning (Gemini), tools for taking actions (Cloud APIs), a knowledge base for grounding (Firestore vector search or Vertex AI Search), and MCP for tool interoperability. Deploy agents on Cloud Run for scalability. Use Firestore for conversation state persistence. Monitor agent behavior with Cloud Logging.",
+    "category": "ai-agents",
+    "tags": ["agents", "adk", "gemini", "architecture"]
+  }
+]

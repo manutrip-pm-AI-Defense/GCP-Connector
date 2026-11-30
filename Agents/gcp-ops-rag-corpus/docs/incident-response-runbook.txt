@@ -1,0 +1,43 @@
+Cloud Incident Response Runbook
+
+Severity Levels
+- SEV1: Production AI service fully down. All predictions failing.
+- SEV2: Degraded performance. Elevated error rates or latency.
+- SEV3: Non-critical issue. Development or staging environment affected.
+- SEV4: Informational. No immediate impact.
+
+Escalation Path
+1. On-call SRE identifies issue via monitoring alert.
+2. SRE pages AI/ML team lead if model-specific issue.
+3. Cloud Platform team engaged if infrastructure-related.
+4. Security team engaged if unauthorized access suspected.
+5. Management notified for SEV1 within 15 minutes.
+
+Common Scenarios
+
+Scenario: Model Endpoint Not Responding
+1. Check endpoint status in Vertex AI console.
+2. Review Cloud Logging for container errors.
+3. Verify IAM permissions on the endpoint.
+4. Check if model was undeployed accidentally.
+5. Redeploy model if needed. Verify traffic split.
+
+Scenario: Data Pipeline Failure
+1. Check Cloud Composer DAG status.
+2. Review BigQuery job history for failures.
+3. Verify source data availability.
+4. Check for schema changes in upstream data.
+5. Re-run failed pipeline tasks.
+
+Scenario: Unexpected Model Predictions
+1. Compare current predictions against baseline.
+2. Check for data drift in recent input data.
+3. Review model version deployed vs expected.
+4. Run validation suite against deployed model.
+5. Roll back to previous model version if needed.
+
+Post-Incident
+- Conduct blameless post-mortem within 48 hours.
+- Document root cause, timeline, and remediation steps.
+- Update monitoring and alerts to catch similar issues.
+- Share learnings with broader engineering team.

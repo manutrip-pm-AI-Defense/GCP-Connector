@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Espresso",
+    "description": "Rich and bold Italian-style coffee, served as a shot",
+    "price": 3.00,
+    "tags": ["hot", "strong", "classic"],
+    "allergens": []
+  },
+  {
+    "name": "Cappuccino",
+    "description": "Espresso topped with steamed milk and foam",
+    "price": 4.50,
+    "tags": ["hot", "milky", "classic"],
+    "allergens": ["dairy"]
+  },
+  {
+    "name": "Latte",
+    "description": "Smooth espresso with lots of steamed milk",
+    "price": 4.75,
+    "tags": ["hot", "milky", "smooth"],
+    "allergens": ["dairy"]
+  },
+  {
+    "name": "Americano",
+    "description": "Espresso diluted with hot water for a lighter taste",
+    "price": 3.50,
+    "tags": ["hot", "classic"],
+    "allergens": []
+  },
+  {
+    "name": "Mocha",
+    "description": "Latte with rich chocolate syrup",
+    "price": 5.25,
+    "tags": ["hot", "sweet", "chocolate"],
+    "allergens": ["dairy"]
+  },
+  {
+    "name": "Cold Brew",
+    "description": "Smooth, slow-steeped cold coffee",
+    "price": 4.00,
+    "tags": ["cold", "smooth"],
+    "allergens": []
+  },
+  {
+    "name": "Iced Latte",
+    "description": "Chilled espresso with cold milk over ice",
+    "price": 5.00,
+    "tags": ["cold", "milky"],
+    "allergens": ["dairy"]
+  },
+  {
+    "name": "Caramel Macchiato",
+    "description": "Vanilla-flavored latte marked with espresso and caramel drizzle",
+    "price": 5.50,
+    "tags": ["hot", "sweet", "milky"],
+    "allergens": ["dairy"]
+  }
+]
